@@ -14,7 +14,7 @@
 
 </div>
 
-# pseudo
+# medical_image_translation
 
 Create projects swiftly from **Funkpixels** (project templates) with this command-line utility. Ideal for generating Python package projects and more.
 
